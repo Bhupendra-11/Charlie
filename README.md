@@ -1,5 +1,3 @@
 # Bhupendra Vishwakarma Portfolio
 
 Personal portfolio built with HTML, CSS, and JavaScript.
-
-The existing AgroHub landing page from this repository is preserved at [agrohub/index.html](agrohub/index.html).
