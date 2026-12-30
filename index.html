@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-style="clay">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhupendra Vishwakarma | Software Developer, AI &amp; Data Science</title>
+  <meta name="description"
+    content="Bhupendra Vishwakarma is a B.Tech CSE (AI & Data Science) student and aspiring software developer building web and mobile applications.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style"
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Space+Grotesk:wght@600;700&display=swap">
+  </noscript>
+
+  <link rel="preload" as="style"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  </noscript>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <div class="logo-cube"><i class="fas fa-cube"></i></div>
+        <span>BV.</span>dev
+      </a>
+
+      <div class="nav-right-cluster">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certificates</a></li>
+          <li><a href="#contact" class="nav-cta">Connect</a></li>
+        </ul>
+
+        <button class="theme-toggle-btn" id="themeToggle"
+          title="Switch Theme (Dark / Light)" aria-label="Toggle Theme">
+          <span class="theme-toggle-disc">
+            <i class="fas fa-moon moon-icon"></i>
+            <i class="fas fa-sun sun-icon"></i>
+          </span>
+          <span class="theme-toggle-label">Dark</span>
+        </button>
+
+        <div class="style-control">
+          <button class="style-toggle-btn" id="styleToggle" type="button" aria-expanded="false"
+            aria-controls="styleMenu" aria-label="Choose visual style">
+            <i class="fas fa-palette" aria-hidden="true"></i>
+            <span class="style-toggle-prefix">Style:</span>
+            <span class="style-toggle-value" id="activeStyleName">Clay</span>
+            <i class="fas fa-chevron-down style-chevron" aria-hidden="true"></i>
+          </button>
+          <div class="style-menu" id="styleMenu" role="menu" aria-label="Visual styles">
+            <button class="style-option active" type="button" role="menuitemradio" aria-checked="true" data-style-choice="clay">
+              <span class="style-option-swatch swatch-clay" aria-hidden="true"></span>
+              <span><b>Claymorphism</b><small>Soft raised surfaces</small></span>
+            </button>
+            <button class="style-option" type="button" role="menuitemradio" aria-checked="false" data-style-choice="glass">
+              <span class="style-option-swatch swatch-glass" aria-hidden="true"></span>
+              <span><b>Glassmorphism</b><small>Frosted glass panels</small></span>
+            </button>
+            <button class="style-option" type="button" role="menuitemradio" aria-checked="false" data-style-choice="neumorphism">
+              <span class="style-option-swatch swatch-neumorphism" aria-hidden="true"></span>
+              <span><b>Neumorphism</b><small>Soft inset and raised surfaces</small></span>
+            </button>
+            <button class="style-option" type="button" role="menuitemradio" aria-checked="false" data-style-choice="aurora">
+              <span class="style-option-swatch swatch-aurora" aria-hidden="true"></span>
+              <span><b>Aurora</b><small>Colorful gradient glow</small></span>
+            </button>
+          </div>
+        </div>
+
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Theme Toggle -->
+  <div class="floating-theme-toggle">
+    <button class="theme-toggle-btn" id="mobileThemeToggle"
+      title="Switch Theme" aria-label="Toggle Theme">
+      <span class="theme-toggle-disc">
+        <i class="fas fa-moon moon-icon"></i>
+        <i class="fas fa-sun sun-icon"></i>
+      </span>
+      <span class="theme-toggle-label">Theme</span>
+    </button>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <canvas id="particles-canvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        <span>Open to Software Development Opportunities</span>
+      </div>
+
+      <h1 class="hero-name">Bhupendra <span class="grad-text">Vishwakarma</span></h1>
+      <h2 class="hero-role">I am a <span class="typed" id="typed-text"></span></h2>
+
+      <p class="hero-desc">
+        B.Tech CSE (AI &amp; Data Science) student building web and mobile applications. Interested in
+        <b>software development</b>, <b>AI and machine learning</b>, and emerging technologies.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-clay btn-clay-primary">
+          <i class="fas fa-layer-group"></i> View Projects (4)
+        </a>
+        <a href="#contact" class="btn-clay btn-clay-outline">
+          <i class="fas fa-paper-plane"></i> Let's Talk
+        </a>
+        <a href="resume.pdf" download class="btn-clay btn-clay-cyan">
+          <i class="fas fa-file-download"></i> Download Resume
+        </a>
+      </div>
+
+      <div class="social-row">
+        <a href="https://github.com/Bhupendra-11" target="_blank"
+          class="social-btn" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/bhupendra-vishwakarma-93583934b/"
+          target="_blank" class="social-btn" title="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <a href="https://www.instagram.com/bhupendra_bhai_11"
+          target="_blank" class="social-btn" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="mailto:bvish8889@gmail.com" class="social-btn" title="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-user"></i> 01. Profile</div>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <p class="section-sub">Passionate about clean code, scalable system design, and AI automation.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card-photo">
+          <div class="floating-chip chip-react"><i class="fab fa-react"></i> React.js</div>
+          <div class="floating-chip chip-django"><i class="fab fa-python"></i> Django &bull; ML</div>
+          <div class="about-img-frame">
+            <img src="images/Charlie.jpeg" alt="Bhupendra Vishwakarma"
+              loading="eager" decoding="async">
+          </div>
+        </div>
+
+        <div class="about-text">
+          <h3>Engineering Impactful <span>Digital Solutions</span></h3>
+          <p>
+            I am a B.Tech student in Computer Science (AI &amp; Data Science) at SISTec, Bhopal. I build web and mobile
+            applications and explore software development, artificial intelligence, and emerging technologies.
+          </p>
+          <p>
+            I have led small project teams, worked across frontend and backend development, and contributed to
+            applications deployed on Render and Vercel.
+          </p>
+
+          <div class="info-clay-grid">
+            <div class="info-clay-box">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><b>Location</b><span>Bhopal, MP, India</span></div>
+            </div>
+            <div class="info-clay-box">
+              <i class="fas fa-phone"></i>
+              <div><b>Phone</b><span>+91 94258 57225</span></div>
+            </div>
+            <div class="info-clay-box">
+              <i class="fas fa-envelope"></i>
+              <div><b>Email</b><span>bvish8889@gmail.com</span></div>
+            </div>
+            <div class="info-clay-box">
+              <i class="fas fa-graduation-cap"></i>
+              <div><b>Degree</b><span>B.Tech CSE (AI &amp; DS)</span></div>
+            </div>
+          </div>
+
+          <div style="display:flex;gap:14px;flex-wrap:wrap;">
+            <a href="#contact" class="btn-clay btn-clay-primary">
+              <i class="fas fa-handshake"></i> Hire Me
+            </a>
+            <a href="#projects" class="btn-clay btn-clay-outline">
+              <i class="fas fa-eye"></i> Explore Work
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section style="padding:35px 24px;">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-folder-open"></i></div>
+          <h3><span class="counter" data-target="4">0</span></h3>
+          <p>Featured Projects</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+          <h3><span class="counter" data-target="9">0</span></h3>
+          <p>Certifications &amp; Programs</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+          <h3><span class="counter" data-target="7">0</span></h3>
+          <p>Events &amp; Competitions</p>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon"><i class="fas fa-users-cog"></i></div>
+          <h3><span class="counter" data-target="3">0</span></h3>
+          <p>Project Teams Led</p>
+        </div>
+      </div>
+    </div>
+  </section>
+    <!-- Education Timeline -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-graduation-cap"></i> 02. Academic Track</div>
+        <h2 class="section-title">Education <span>Timeline</span></h2>
+        <p class="section-sub">Strong computer science, math, and analytical foundation.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2024 - 2028</span>
+            <h3>B.Tech - CSE (AI &amp; Data Science)</h3>
+            <p>Sagar Institute of Science and Technology (SISTec), Bhopal</p>
+            <span style="font-size:12px;color:var(--secondary);font-weight:600;">Currently Pursuing</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2024</span>
+            <h3>12th Standard - MP Board</h3>
+            <p>Vidya Sagar Hr. Sec. School, Bhanpur, Bhopal</p>
+            <span style="font-size:12px;color:var(--primary-light);font-weight:600;">Head Boy &bull; PCM + Biology</span>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2022</span>
+            <h3>10th Standard - MP Board</h3>
+            <p>Vidya Sagar Hr. Sec. School, Bhanpur, Bhopal</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-code"></i> 03. Competencies</div>
+        <h2 class="section-title">Technical <span>Stack</span></h2>
+        <p class="section-sub">Skills listed across software development, AI, data science, and deployment.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <div class="skill-head"><i class="fab fa-react"></i><h3>Frontend Dev</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">JavaScript (ES6+)</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-head"><i class="fas fa-server"></i><h3>Backend Dev</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">Flask</span>
+            <span class="skill-tag">REST APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-head"><i class="fas fa-brain"></i><h3>AI &amp; Data Science</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Machine Learning</span>
+            <span class="skill-tag">Deep Learning (DL)</span>
+            <span class="skill-tag">LLM</span>
+            <span class="skill-tag">NLP</span>
+            <span class="skill-tag">RAG</span>
+            <span class="skill-tag">AI Agents &amp; Automation</span>
+            <span class="skill-tag">Prompt Engineering</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-head"><i class="fas fa-chart-line"></i><h3>Data Science</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">NumPy &amp; Pandas</span>
+            <span class="skill-tag">Matplotlib &amp; Seaborn</span>
+            <span class="skill-tag">Data Preprocessing &amp; Transformation</span>
+            <span class="skill-tag">Power BI</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-head"><i class="fas fa-database"></i><h3>Databases &amp; Deployment</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">PostgreSQL</span>
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">Git &bull; GitHub</span>
+            <span class="skill-tag">Render / Vercel</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-head"><i class="fas fa-terminal"></i><h3>Languages</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">C++</span>
+            <span class="skill-tag">C</span>
+            <span class="skill-tag">Java</span>
+          </div>
+        </div>
+
+        <div class="skill-box">
+          <div class="skill-head"><i class="fas fa-cogs"></i><h3>Core CS</h3></div>
+          <div class="skill-tags">
+            <span class="skill-tag">Data Structures &amp; Algorithms</span>
+            <span class="skill-tag">Object-Oriented Programming</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-rocket"></i> 04. Featured Work</div>
+        <h2 class="section-title">Selected <span>Projects</span></h2>
+        <p class="section-sub">Web and mobile projects built with HTML, CSS, JavaScript, Flask, Django, Flutter, and Supabase.</p>
+      </div>
+
+      <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All Projects (4)</button>
+        <button class="filter-btn" data-filter="web">Web Apps (3)</button>
+        <button class="filter-btn" data-filter="mobile">Mobile &amp; Cloud (1)</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Personal Portfolio -->
+        <div class="pro-card" data-category="web">
+          <div class="pro-window-bar">
+            <div class="window-dots">
+              <span class="w-dot red"></span><span class="w-dot yellow"></span><span class="w-dot green"></span>
+            </div>
+            <span class="pro-domain-badge">Bhupendra's Portfolio</span>
+            <span class="pro-type-badge badge-react-type">HTML &bull; CSS &bull; JavaScript</span>
+          </div>
+          <div class="pro-visual bg-portfolio">
+            <div class="mockup-clay-box">
+              <div class="mockup-row">
+                <span class="mockup-title"><i class="fas fa-palette"></i> Portfolio &amp; Style Showcase</span>
+                <span class="mockup-stat">4 VISUAL STYLES</span>
+              </div>
+              <div class="mockup-bar"><div class="mockup-progress prog-cyan"></div></div>
+              <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;">
+                <span>Dark &amp; Light</span><span>Certificate Slider</span><span>Responsive Layout</span>
+              </div>
+            </div>
+          </div>
+          <div class="pro-body">
+            <h3>Personal Portfolio Website</h3>
+            <p class="pro-desc">A responsive portfolio for my profile, skills, projects, and certificates, with separate Dark/Light and visual-style controls.</p>
+            <div class="pro-highlights">
+              <span class="pro-chip">HTML</span><span class="pro-chip">CSS</span>
+              <span class="pro-chip">JavaScript</span><span class="pro-chip">Theme Selector</span>
+            </div>
+            <div class="pro-actions">
+              <button class="btn-pro btn-pro-primary open-details-btn" data-key="portfolio"><i class="fas fa-sitemap"></i> Project Details</button>
+              <a href="#home" class="btn-pro btn-pro-outline"><i class="fas fa-eye"></i> View Site</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- AgroHub -->
+        <div class="pro-card" data-category="web">
+          <div class="pro-window-bar">
+            <div class="window-dots">
+              <span class="w-dot red"></span><span class="w-dot yellow"></span><span class="w-dot green"></span>
+            </div>
+            <span class="pro-domain-badge">agrohub-lxa8.onrender.com</span>
+            <span class="pro-type-badge badge-django-type">Flask &bull; Render</span>
+          </div>
+          <div class="pro-visual bg-agrohub">
+            <div class="mockup-clay-box">
+              <div class="mockup-row">
+                <span class="mockup-title"><i class="fas fa-seedling"></i> Farmer-to-Consumer Marketplace</span>
+                <span class="mockup-stat">TEAM LEAD (5)</span>
+              </div>
+              <div class="mockup-bar"><div class="mockup-progress prog-green"></div></div>
+              <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;">
+                <span>Direct Commerce</span><span>Farmer Listings</span><span>Live on Render</span>
+              </div>
+            </div>
+          </div>
+          <div class="pro-body">
+            <h3>AgroHub</h3>
+            <p class="pro-desc">A farmer-to-consumer marketplace for direct agricultural commerce. Led a team of five and developed frontend and backend modules.</p>
+            <div class="pro-highlights">
+              <span class="pro-chip">HTML &amp; CSS</span><span class="pro-chip">JavaScript</span>
+              <span class="pro-chip">Flask</span><span class="pro-chip">Render</span>
+            </div>
+            <div class="pro-actions">
+              <button class="btn-pro btn-pro-primary open-details-btn" data-key="agrohub"><i class="fas fa-sitemap"></i> Project Details</button>
+              <a href="https://agrohub-lxa8.onrender.com" target="_blank" rel="noopener noreferrer" class="btn-pro btn-pro-outline"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- VidyaSarthi -->
+        <div class="pro-card" data-category="mobile">
+          <div class="pro-window-bar">
+            <div class="window-dots">
+              <span class="w-dot red"></span><span class="w-dot yellow"></span><span class="w-dot green"></span>
+            </div>
+            <span class="pro-domain-badge">web-chi-snowy-74.vercel.app</span>
+            <span class="pro-type-badge badge-react-type">Flutter &bull; Supabase</span>
+          </div>
+          <div class="pro-visual bg-vidyasarthi">
+            <div class="mockup-clay-box">
+              <div class="mockup-row">
+                <span class="mockup-title"><i class="fas fa-graduation-cap"></i> Student-Parent Monitoring</span>
+                <span class="mockup-stat">TEAM LEAD (4)</span>
+              </div>
+              <div class="mockup-bar"><div class="mockup-progress prog-amber"></div></div>
+              <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;">
+                <span>Student Progress</span><span>Parent Communication</span><span>Supabase</span>
+              </div>
+            </div>
+          </div>
+          <div class="pro-body">
+            <h3>VidyaSarthi</h3>
+            <p class="pro-desc">An AI-based student-parent monitoring app. Led a team of four and built features for student progress insights and parent-student communication.</p>
+            <div class="pro-highlights">
+              <span class="pro-chip">Flutter</span><span class="pro-chip">Dart</span>
+              <span class="pro-chip">Supabase</span><span class="pro-chip">Vercel</span>
+            </div>
+            <div class="pro-actions">
+              <button class="btn-pro btn-pro-primary open-details-btn" data-key="vidyasarthi"><i class="fas fa-sitemap"></i> Project Details</button>
+              <a href="https://web-chi-snowy-74.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-pro btn-pro-outline"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- LapMate -->
+        <div class="pro-card" data-category="web">
+          <div class="pro-window-bar">
+            <div class="window-dots">
+              <span class="w-dot red"></span><span class="w-dot yellow"></span><span class="w-dot green"></span>
+            </div>
+            <span class="pro-domain-badge">LapMate &bull; Django &amp; MySQL</span>
+            <span class="pro-type-badge badge-ml-type">Web App &bull; Django</span>
+          </div>
+          <div class="pro-visual bg-laptop">
+            <div class="mockup-clay-box">
+              <div class="mockup-row">
+                <span class="mockup-title"><i class="fas fa-laptop"></i> Laptop Recommendation System</span>
+                <span class="mockup-stat">TEAM LEAD (4)</span>
+              </div>
+              <div class="mockup-bar"><div class="mockup-progress prog-cyan"></div></div>
+              <div style="display:flex;justify-content:space-between;margin-top:8px;font-size:11px;">
+                <span>Web Application</span><span>Django</span><span>MySQL</span>
+              </div>
+            </div>
+          </div>
+          <div class="pro-body">
+            <h3>LapMate</h3>
+            <p class="pro-desc">A web-based laptop recommendation system built with Django and MySQL. Led a team of four in its design and development.</p>
+            <div class="pro-highlights">
+              <span class="pro-chip">HTML &amp; CSS</span><span class="pro-chip">JavaScript</span>
+              <span class="pro-chip">Django</span><span class="pro-chip">MySQL</span>
+            </div>
+            <div class="pro-actions">
+              <button class="btn-pro btn-pro-primary open-details-btn" data-key="lapmate"><i class="fas fa-sitemap"></i> Project Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-award"></i> 05. Certifications &amp; Programs</div>
+        <h2 class="section-title">Certifications <span>&amp; Programs</span></h2>
+        <p class="section-sub">Courses, badges, and training listed on my resume.</p>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="python-essentials"><div class="cert-badge-icon"><i class="fas fa-award"></i></div><h4>Python Essentials 1 &amp; 2</h4><span>Cisco</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="intro-data-science"><div class="cert-badge-icon"><i class="fas fa-chart-bar"></i></div><h4>Introduction to Data Science</h4><span>Cisco</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="modern-ai"><div class="cert-badge-icon"><i class="fas fa-robot"></i></div><h4>Introduction to Modern AI</h4><span>Cisco</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="apply-ai-reviews"><div class="cert-badge-icon"><i class="fas fa-star"></i></div><h4>Apply AI: Analyze Customer Reviews</h4><span>Cisco</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="ieee-summer-school"><div class="cert-badge-icon"><i class="fas fa-graduation-cap"></i></div><h4>IEEE Summer School</h4><span>IIT Indore</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="google-skill-badges"><div class="cert-badge-icon"><i class="fab fa-google"></i></div><h4>Google Skill Badges</h4><span>Google</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="gfg-python"><div class="cert-badge-icon"><i class="fas fa-laptop-code"></i></div><h4>Python Programming</h4><span>GeeksforGeeks</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="saksham-app-dev"><div class="cert-badge-icon"><i class="fas fa-mobile-alt"></i></div><h4>App Development</h4><span>Saksham</span></div>
+        <div class="cert-card certificate-trigger" tabindex="0" data-certificate="ncvet-training"><div class="cert-badge-icon"><i class="fas fa-headset"></i></div><h4>Customer Care Executive Training, 600 Hours</h4><span>NCVET</span></div>
+      </div>
+      <div class="certificate-preview" id="certificatePreview" role="region" aria-label="Certificate image slider" aria-hidden="true">
+        <div class="certificate-preview-header">
+          <div>
+            <span class="certificate-preview-kicker">Certificate preview</span>
+            <h3 id="certificatePreviewTitle">Certificate</h3>
+          </div>
+          <button class="certificate-preview-close" id="certificatePreviewClose" type="button" aria-label="Close certificate preview">
+            <i class="fas fa-times" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="certificate-slide-stage">
+          <img id="certificatePreviewImage" class="certificate-preview-image" alt="">
+          <p id="certificatePreviewEmpty" class="certificate-preview-empty" role="status"></p>
+        </div>
+        <div class="certificate-preview-controls">
+          <button class="certificate-slider-btn" id="certificatePrev" type="button" aria-label="Previous certificate image">
+            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <span id="certificateSlideStatus" aria-live="polite">1 / 1</span>
+          <button class="certificate-slider-btn" id="certificateNext" type="button" aria-label="Next certificate image">
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+        <p class="certificate-preview-help">Add images to <code>images/certificates/</code> and edit the file list in <code>script.js</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Achievements -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-trophy"></i> 06. Activities</div>
+        <h2 class="section-title">Achievements <span>&amp; Activities</span></h2>
+        <p class="section-sub">Hackathons, technology events, and an industry visit from my resume.</p>
+      </div>
+      <div class="achieve-grid">
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-industry"></i></div><div><h4>TCS Indore</h4><p>Industrial visit</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-robot"></i></div><div><h4>Google AI Day 2.0</h4><p>ML Bhopal event</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-trophy"></i></div><div><h4>Smart India Hackathon</h4><p>Participant</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-code"></i></div><div><h4>Oriental TechHack 2.0</h4><p>Participant</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-medal"></i></div><div><h4>BGI Hackathon</h4><p>Participant</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-lightbulb"></i></div><div><h4>Prestige Ideathon</h4><p>Participant</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-map-marked-alt"></i></div><div><h4>MP Tourism Quiz</h4><p>District-level participant</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Professional Strengths -->
+  <section id="strengths">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-user-check"></i> 07. Beyond Code</div>
+        <h2 class="section-title">Professional <span>Strengths</span></h2>
+        <p class="section-sub">Leadership, entrepreneurship, and languages from my resume.</p>
+      </div>
+      <div class="achieve-grid">
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-users"></i></div><div><h4>Leadership</h4><p>Project lead for teams of 4–5; cross-functional collaboration and product requirement documents.</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-hammer"></i></div><div><h4>Entrepreneurship</h4><p>Furniture manufacturing and customization work.</p></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-language"></i></div><div><h4>Languages</h4><p>English and Hindi.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interests -->
+  <section id="interests">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-heart"></i> 08. Interests</div>
+        <h2 class="section-title">Interests <span>&amp; Hobbies</span></h2>
+        <p class="section-sub">A few things I enjoy outside software development.</p>
+      </div>
+      <div class="achieve-grid">
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-music"></i></div><div><h4>Singing</h4></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-pencil-alt"></i></div><div><h4>Sketching</h4></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-image"></i></div><div><h4>Image Editing</h4></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-book-open"></i></div><div><h4>Reading Novels</h4></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-star"></i></div><div><h4>Learning About the Universe &amp; Solar System</h4></div></div>
+        <div class="achieve-card"><div class="achieve-icon"><i class="fas fa-map-marked-alt"></i></div><div><h4>Visiting Tourist Places</h4></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge"><i class="fas fa-envelope-open"></i> 09. Get In Touch</div>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+        <p class="section-sub">Have a project in mind, an opportunity, or want to collaborate? Send a message!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>Contact Information</h3>
+
+          <div class="contact-row">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><h5>Location</h5><p>Bhopal, MP, India</p></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div><h5>Phone</h5><p>+91 94258 57225</p></div>
+          </div>
+          <div class="contact-row">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div><h5>Professional Email</h5><p>bvish8889@gmail.com</p></div>
+          </div>
+          <div class="social-row" style="margin-top:24px;">
+            <a href="https://github.com/Bhupendra-11" target="_blank" class="social-btn" title="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/bhupendra-vishwakarma-93583934b/" target="_blank" class="social-btn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/bhupendra_bhai_11" target="_blank" class="social-btn" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:bvish8889@gmail.com" class="social-btn" title="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" class="clay-input" placeholder="e.g. John Doe" required>
+            </div>
+            <div class="form-group">
+              <label>Your Email</label>
+              <input type="email" class="clay-input" placeholder="e.g. john@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" class="clay-input" placeholder="e.g. Project Opportunity / Collaboration" required>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea class="clay-textarea" placeholder="Hello Bhupendra, I would like to discuss..." required></textarea>
+          </div>
+          <button type="submit" class="btn-clay btn-clay-primary" style="width:100%;justify-content:center;">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Designed &amp; Developed with <span>&#10084;</span> by <b>Bhupendra Vishwakarma</b></p>
+    <p style="margin-top:4px;color:var(--text-muted);font-size:12.5px;">B.Tech CSE (AI &amp; Data Science) &bull; SISTec, Bhopal, MP</p>
+  </footer>
+
+  <!-- Back to Top -->
+  <div class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></div>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-box">
+      <div class="modal-close" id="modalClose"><i class="fas fa-times"></i></div>
+      <div class="modal-header">
+        <div class="modal-icon-badge" id="modalIcon"><i class="fas fa-code"></i></div>
+        <div>
+          <h3 id="modalTitle">Project Architecture</h3>
+          <span id="modalCategory" style="color:var(--secondary);font-size:13px;font-weight:700;">Full Stack</span>
+        </div>
+      </div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <ul class="modal-points" id="modalPoints"></ul>
+      <div class="modal-btns">
+        <a href="https://github.com/Bhupendra-11" target="_blank" rel="noopener noreferrer" class="btn-pro btn-pro-primary"><i class="fab fa-github"></i> GitHub Profile</a>
+        <button class="btn-pro btn-pro-outline" id="modalCloseBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
